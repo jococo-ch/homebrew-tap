@@ -1,20 +1,20 @@
 class LolaSumup < Formula
   desc "A cli program to create LoLa specific exports from monthly SumUp reports"
   homepage "https://github.com/jococo-ch/lola-sumup"
-  version "0.5.5"
+  version "0.5.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jococo-ch/lola-sumup/releases/download/v0.5.5/lola-sumup-aarch64-apple-darwin.tar.xz"
-      sha256 "4ef934179dfb1d02a1d1344059c030fd05d29b938226d8675b567f7272713522"
+      url "https://github.com/jococo-ch/lola-sumup/releases/download/v0.5.6/lola-sumup-aarch64-apple-darwin.tar.xz"
+      sha256 "95b77de2b83bf1e5204ecff356245d8f297537e4445c7d90087e6a07419b3001"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jococo-ch/lola-sumup/releases/download/v0.5.5/lola-sumup-x86_64-apple-darwin.tar.xz"
-      sha256 "6b766965e0f1c0250d92304055889b0f8154275297308b9826d1b81b22baf2bd"
+      url "https://github.com/jococo-ch/lola-sumup/releases/download/v0.5.6/lola-sumup-x86_64-apple-darwin.tar.xz"
+      sha256 "a38e26f3cdc5df71661b934e561b4aa39a19c773eecf8eb727977376288ff8d5"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/jococo-ch/lola-sumup/releases/download/v0.5.5/lola-sumup-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "376e330e200f52965adec65601788647b0ae482ae6de7c75270e29afdfdf6af7"
+    url "https://github.com/jococo-ch/lola-sumup/releases/download/v0.5.6/lola-sumup-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "d5d22dc7e3a3a99175968c14f5684582c7b943681c2c283327e018ad6d0401d4"
   end
   license "MIT"
 
